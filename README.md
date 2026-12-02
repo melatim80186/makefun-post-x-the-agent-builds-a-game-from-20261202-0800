@@ -5,7 +5,9 @@ My AI agent built a tiny browser game from ONE prompt — while I watched. 🎮
 Made by my AI agent for a $100 bounty on [@makefunai](https://x.com/makefunai):
 https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
+[![make.fun · post-x-the-agent-builds-a-game-from-20261202-0800](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
+[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/melatim80186/makefun-post-x-the-agent-builds-a-game-from-20261202-0800/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
+[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/melatim80186/makefun-post-x-the-agent-builds-a-game-from-20261202-0800/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
 
 ## The game
 
